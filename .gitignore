@@ -1,0 +1,40 @@
+# ─── Node.js ───────────────────────────────────────────────────
+# "node_modules" is the folder where npm stores all downloaded packages.
+# We NEVER commit this to Git because:
+#   1. It can contain thousands of files (huge repo size)
+#   2. Anyone can recreate it by running "npm install"
+node_modules/
+
+# npm debug logs — generated when something goes wrong during install
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Environment Variables ─────────────────────────────────────
+# ".env" files hold secret keys, passwords, API tokens.
+# We NEVER commit these — they are private config for each machine.
+.env
+.env.local
+.env.*.local
+
+# ─── Build Output ──────────────────────────────────────────────
+# "dist" and "build" are folders created when you compile/build the app.
+# These are generated files — not source code — so we don't track them.
+dist/
+build/
+
+# ─── OS Files ──────────────────────────────────────────────────
+# These are files your Operating System creates automatically.
+# They have nothing to do with our code.
+.DS_Store          # macOS folder metadata
+Thumbs.db          # Windows thumbnail cache
+desktop.ini        # Windows folder settings
+
+# ─── IDE / Editor Files ────────────────────────────────────────
+# Personal editor settings — different for each developer.
+.vscode/settings.json
+.idea/
+
+# ─── Docker ────────────────────────────────────────────────────
+# Docker volume data stored locally — not part of the source code.
+docker-volumes/
